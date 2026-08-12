@@ -10,4 +10,4 @@ Soundtrack 4: [The Wild Sleeve](https://m.youtube.com/shorts/jakncyjR-xU)
 
 Soundtrack 5: [Queued & Occupied](https://m.youtube.com/shorts/Uuu8JLz-8zI)
 
-(Disclaimer: All of the soundtracks are copyright free with Credit.)
+(Disclaimer: All of the soundtracks are copyright free, but you must give Credit.)
