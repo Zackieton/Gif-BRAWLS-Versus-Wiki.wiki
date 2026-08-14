@@ -10,7 +10,7 @@ Cut/Scrapped Album Cover:
 <img width="300" height="300" alt="1432" src="https://github.com/user-attachments/assets/c9c5b7d9-27c5-4080-a4ce-c5bf2378f254" />
 
 
-GBV Menu Theme Cover Art:
+GBV Menu Theme Cover Art Track 0:
 
 <img width="300" height="300" alt="2054" src="https://github.com/user-attachments/assets/f44be235-65bc-4bda-93d4-5fdf60b77e72" />
 
