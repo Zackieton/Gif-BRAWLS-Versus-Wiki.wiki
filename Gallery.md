@@ -30,5 +30,9 @@ Queued & Occupied/Queued Theme Cover Art Track 4:
 
 <img width="300" height="300" alt="2058" src="https://github.com/user-attachments/assets/92265a58-0656-4c61-a8b4-7289dea6a868" />
 
+Ya a Winner!/Victory Theme Cover Art Track 5:
 
-Credit: King & Zack
+<img width="300" height="300" alt="2063" src="https://github.com/user-attachments/assets/86707dd8-cd0d-43da-807b-8570a54ca816" />
+
+
+Credit: Album Covers made by King & Zack
