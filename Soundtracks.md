@@ -30,7 +30,7 @@ Soundtrack 5: [Queued & Occupied](https://m.youtube.com/shorts/Uuu8JLz-8zI)
 
 
 
-Soundtrack 6: Ya a Winner! (No link for it yet.)
+Soundtrack 6: [Ya a Winner!](https://youtube.com/shorts/QMB4J-XTsdg?is=6nhN6kCKB1zoSL4X)
 
 
 <img width="300" height="300" alt="2063" src="https://github.com/user-attachments/assets/262e15cf-2ffa-44ec-80eb-b90e60f83be3" />
