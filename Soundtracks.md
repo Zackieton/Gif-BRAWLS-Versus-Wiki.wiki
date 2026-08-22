@@ -35,6 +35,7 @@ Soundtrack 6: [Ya a Winner!](https://youtube.com/shorts/QMB4J-XTsdg?is=6nhN6kCKB
 
 <img width="300" height="300" alt="2063" src="https://github.com/user-attachments/assets/262e15cf-2ffa-44ec-80eb-b90e60f83be3" />
 
+Soundtrack 7: 
 
 **Scrapped Soundtracks:**
 
