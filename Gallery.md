@@ -34,5 +34,9 @@ Ya a Winner!/Victory Theme Cover Art Track 5:
 
 <img width="300" height="300" alt="2063" src="https://github.com/user-attachments/assets/86707dd8-cd0d-43da-807b-8570a54ca816" />
 
+Nothin' But Immature/Tutorial Theme Cover Art Track 6:
+
+<img width="300" height="300" alt="2160" src="https://github.com/user-attachments/assets/b95e0519-6d68-4b1e-bbf2-2052c804ecce" />
+
 
 Credit: Album Covers made by King & Zack
