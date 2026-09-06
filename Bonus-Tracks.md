@@ -8,3 +8,6 @@
 
 <img width="300" height="300" alt="2325" src="https://github.com/user-attachments/assets/bc122242-af26-4802-a672-5aa4e86e19ca" />
 
+[Spicy Mint](https://m.youtube.com/shorts/iuAYBuNTHYY)
+
+<img width="300" height="300" alt="2344" src="https://github.com/user-attachments/assets/3ba9b1df-7112-4237-814f-3679d6b856fc" />
