@@ -22,13 +22,15 @@ Soundtrack 5: [Shenanigans](https://youtube.com/shorts/0ahVUAPRuQs?si=1aKJa6ZnX9
 
 <img width="300" height="300" alt="2056" src="https://github.com/user-attachments/assets/54e11e07-5a58-433b-bf22-d2dc3ba86311" />
 
+Soundtrack 6: [Adrenalino](https://m.youtube.com/watch?v=SKFrdqXX9Mw)
 
-Soundtrack 6: [The Wild Sleeve](https://m.youtube.com/shorts/jakncyjR-xU)
+<img width="300" height="300" alt="2345" src="https://github.com/user-attachments/assets/e8a71e07-e1cf-49a9-ac29-935d50c1370a" />
+
+Soundtrack 7: [The Wild Sleeve](https://m.youtube.com/shorts/jakncyjR-xU)
 
 <img width="300" height="300" alt="2057" src="https://github.com/user-attachments/assets/3d8778f8-483e-465c-8ea5-8848fb7bcd08" />
 
-Soundtrack 7: [Ya a Winner!](https://youtube.com/shorts/QMB4J-XTsdg?is=6nhN6kCKB1zoSL4X)
-
+Soundtrack 8: [Ya a Winner!](https://youtube.com/shorts/QMB4J-XTsdg?is=6nhN6kCKB1zoSL4X)
 
 <img width="300" height="300" alt="2063" src="https://github.com/user-attachments/assets/262e15cf-2ffa-44ec-80eb-b90e60f83be3" />
 
